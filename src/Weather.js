@@ -6,6 +6,7 @@ function Weather() {
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState("");
 
+    // Change back to:
     const API_KEY = process.env.REACT_APP_WEATHER_KEY;
 
     const fetchWeather = async () => {
